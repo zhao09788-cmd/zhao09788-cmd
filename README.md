@@ -9,5 +9,5 @@
 ---
 
 ### 最近在折腾
-- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v5）：面向英语老师的本地自动改卷网页工具，新增原卷直显交互式点选括号横线录答案与高精度矢量 PDF 答题卡
+- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v6）：面向英语老师的本地自动改卷网页工具，新增门口易测兼容矢量 PDF 答题卡、严格题型顺序校验与原卷识别修复
 - 正在学习使用 GitHub 记录自己的项目和日常折腾
