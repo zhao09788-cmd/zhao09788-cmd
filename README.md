@@ -9,5 +9,5 @@
 ---
 
 ### 最近在折腾
-- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v3）：面向英语老师的本地自动改卷网页工具，新增班级管理页面及 `.xlsx`/`.xls`/`.csv` 花名册自动识别导入
+- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v3.1）：面向英语老师的本地自动改卷网页工具，班级管理与花名册自动识别导入（已修复样式缓存问题）
 - 正在学习使用 GitHub 记录自己的项目和日常折腾
