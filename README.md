@@ -9,5 +9,5 @@
 ---
 
 ### 最近在折腾
-- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v6）：面向英语老师的本地自动改卷网页工具，新增门口易测兼容矢量 PDF 答题卡、严格题型顺序校验与原卷识别修复
+- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v6.1）：面向英语老师的本地自动改卷网页工具，门口易测扁圆填涂框与学号分隔线优化
 - 正在学习使用 GitHub 记录自己的项目和日常折腾
