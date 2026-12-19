@@ -9,5 +9,5 @@
 ---
 
 ### 最近在折腾
-- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v1）：面向六年级英语老师的本地自动改卷网页工具，完成图标方案与极简登录注册系统
+- **[英批宝 / 轻阅英语 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v2）：面向六年级英语老师的本地自动改卷网页工具，新增现代米黄风格首页、顶部功能栏、动态问候及四大工作板块
 - 正在学习使用 GitHub 记录自己的项目和日常折腾
