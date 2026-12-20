@@ -9,5 +9,5 @@
 ---
 
 ### 最近在折腾
-- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v7.3）：面向英语老师的本地自动改卷网页工具，支持非选择题答题卡可视化编辑与实时矢量 PDF 预览，涂卡方框已收窄优化
+- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v7.4）：面向英语老师的本地自动改卷网页工具，支持非选择题答题卡可视化编辑与实时矢量 PDF 预览，涂卡方框已调整为标准扁长比例
 - 正在学习使用 GitHub 记录自己的项目和日常折腾
