@@ -9,5 +9,5 @@
 ---
 
 ### 最近在折腾
-- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v9.1）：面向英语老师的本地自动改卷网页工具，支持 7666 局域网 iPhone 竖版整页 A4 取景框无感连扫、高精度 OMR 识别、4 路并发 DeepSeek 填空/作文批改与「改成绩」界面
+- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v9.2）：面向英语老师的本地自动改卷网页工具，支持 7666 局域网 iPhone 竖版 A4 无感连扫、自动保存类扫描全能王智能高清答题卡与 ZIP 批量下载
 - 正在学习使用 GitHub 记录自己的项目和日常折腾
