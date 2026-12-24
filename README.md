@@ -9,5 +9,5 @@
 ---
 
 ### 最近在折腾
-- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)**（v11）：面向英语老师的本地自动改卷网页工具，支持 `.doc/.docx/.txt/.md/.pdf` 试卷解析、全站受信任 HTTPS、手机端无感连扫、学生专属可打印红笔留痕批注 PDF（批量合并/打包）与三级学情分析
+- **[英批宝 (yingpibao)](https://github.com/zhao09788-cmd/yingpibao)** (12)：面向小学英语老师的本地自动改卷网页工具，新增 24 项 OpenCV 级视觉算法、双侧谷值抗阴影外框检测、形态学闭运算背景均衡与零阴影智能高清扫描（支持红笔留痕批注 PDF、批量双面打印、.doc 上传、局域网 HTTPS 手机连扫与 5 分钟断连看门狗）。
 - 正在学习使用 GitHub 记录自己的项目和日常折腾
